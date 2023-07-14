@@ -21,7 +21,7 @@ See the following code for building the page.
 PageBuilder builder = new PageBuilder(menu) // pass in the menu
     // There is a cursor that points to slot 0 initially
 
-    // Adds the item to the slot the cursor points add, and increments the cursor.
+    // Adds the item to the slot the cursor points at, and increments the cursor.
     .addItem(new ItemStack(Material.APPLE))
 
     // Adds the item but with an ItemBuilder.
